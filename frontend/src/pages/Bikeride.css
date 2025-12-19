@@ -1,0 +1,80 @@
+.ride-page {
+  min-height: 100vh;
+  background: #f2f2f2;
+  padding: 40px;
+  font-family: Arial, sans-serif;
+}
+
+.ride-card {
+  max-width: 420px;
+  background: white;
+  margin: auto;
+  padding: 28px;
+  border-radius: 16px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+.ride-title {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.ride-subtitle {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.ride-card input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 14px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.fare-box {
+  background: #f7f7f7;
+  padding: 14px;
+  border-radius: 10px;
+  font-size: 14px;
+  margin-bottom: 16px;
+}
+
+.confirm-btn {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.bike-btn {
+  background: #1a1a1a;
+  color: white;
+}
+
+.bike-btn:hover {
+  background: #333;
+}
+
+.car-btn {
+  background: #000;
+  color: white;
+}
+
+.car-btn:hover {
+  background: #222;
+}
+
+.status-text {
+  margin-top: 14px;
+  font-size: 14px;
+  text-align: center;
+  color: #333;
+}
